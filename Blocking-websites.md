@@ -1,6 +1,6 @@
 The Website Blocker add-on allows you to block access to specific websites. Creating a new blocking rule can be done using the add-on options.
 
-The add-on options can be accessed a variety of ways. If you see the Website Blocker icon button in your Firefox toolbar at the top of the browser, clicking on it should open the options. If you don't see that icon, you can press the menu button (three lines button) in the top-right corner of Firefox and select Add-ons. The add-on list should have Website Blocker on it. Press the three dotted button next to the Website Blocker and select Options.
+If you don't know how to open the add-on options, please refer to the [Opening addon options](https://github.com/WesleyBranton/Website-Blocker/wiki/Opening-addon-options) page on this wiki.
 
 To efficiently and correctly make a blocking rule, you should make sure that you fully understand the anatomy of a website URL. This will help you to ensure that you are making the correct rules. To learn more, please refer to the [Anatomy of a URL](https://github.com/WesleyBranton/Website-Blocker/wiki/Anatomy-of-a-URL) page on this wiki.
 

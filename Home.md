@@ -1,6 +1,7 @@
 Welcome to the Website Blocker wiki! This wiki has many great articles to help you use the Website Blocker add-on.
 
 ### Settings
+* [Opening addon options](https://github.com/WesleyBranton/Website-Blocker/wiki/Opening-addon-options)
 * [Blocking websites](https://github.com/WesleyBranton/Website-Blocker/wiki/Blocking-websites)
 * [Unblocking websites](https://github.com/WesleyBranton/Website-Blocker/wiki/Unblocking-websites)
 * [Exporting blocked websites](https://github.com/WesleyBranton/Website-Blocker/wiki/Exporting-blocked-websites)
