@@ -1,0 +1,5 @@
+If you would like to stop Website Blocker from blocking access to a website, you can remove the blocking rule that's stopping Firefox from connecting to the website. This can be done using the add-on options.
+
+The add-on options can be accessed a variety of ways. If you see the Website Blocker icon button in your Firefox toolbar at the top of the browser, clicking on it should open the options. If you don't see that icon, you can press the menu button (three lines button) in the top-right corner of Firefox and select Add-ons. The add-on list should have Website Blocker on it. Press the three dotted button next to the Website Blocker and select Options.
+
+To remove a rule, go to the Remove tab and find the rule that you are looking for. You can use the search bar on the options page to help you find the rule that you're looking for. Once you have found the rule, press the red X button next to the rule to delete it.
