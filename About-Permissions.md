@@ -5,5 +5,7 @@ This permission is required in order for the add-on to see the URL that you are 
 
 **The add-on does not see the content of the websites you visit, nor does it log your activity.** This permission is given to the add-on solely so that it can filter the pages you are trying to visit.
 
-## Download files and read and modify the browser’s download history
+## Download files and read and modify the browser’s download history (Optional)
 When you export your block list from the add-on options, Firefox treats the saved file as a "download", even though it comes entirely from a file that's created by Firefox not a website server. For this reason, the add-on needs to be able to "download files" for the importing and exporting of settings to work properly.
+
+You will be asked to grant this permission the first time you try to export your block list.
